@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartonero Life</title>
+<meta name="description" content="Un juego de mundo abierto en Flores, Buenos Aires. Gratis para Mac y Windows.">
+<meta property="og:title" content="Cartonero Life">
+<meta property="og:description" content="Un juego de mundo abierto en Flores, Buenos Aires. Gratis para Mac y Windows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yosefradzi.github.io/cartonero-life/">
+<meta property="og:image" content="https://yosefradzi.github.io/cartonero-life/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c4161f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c4161f'/%3E%3Cpath d='M5 9h17v10H5zM22 18l6 3' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Ccircle cx='12' cy='23' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap">
+<style>
+:root{--rojo:#c4161f;--azul:#1b2550;--tinta:#15182a;--gris:#50556b;--sol:#ffc62e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2{font:400 1em/1.08 Anton,Impact,"Arial Narrow",sans-serif;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,50px)}h3{font-size:21px;line-height:1.25;margin:0}p{margin:0}
+.band{padding:clamp(48px,7vw,92px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
+a{color:inherit}:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+
+header{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);min-height:min(780px,94svh);background:var(--rojo);color:#fff}
+header>div{display:flex;flex-direction:column;justify-content:center;gap:24px;padding:48px 4vw 48px max(5vw,18px)}
+header>img{object-position:62% 50%;min-height:100%;height:0}
+h1{font-size:clamp(58px,8.6vw,128px);line-height:.98}
+.lema{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:30em}
+.bajar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;max-width:560px}
+.b{display:block;padding:15px 20px;border-radius:8px;background:#fff;color:var(--tinta);text-decoration:none;transition:transform .15s}
+.b:hover{transform:translateY(-2px)}.b b{display:block;font-size:20px;line-height:1.3}.b span{font-size:15px;color:var(--gris)}
+.nota{font-size:15px}
+#pasar{display:none;font:600 16px Archivo,sans-serif;color:#fff;background:none;border:2px solid #fff;border-radius:8px;min-height:48px;padding:0 20px;cursor:pointer;justify-self:start}
+
+.fotos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 20px;margin-top:40px}
+figure{margin:0;grid-column:span 2}figure.g{grid-column:span 3}
+figure div{aspect-ratio:16/10;overflow:hidden;border-radius:6px;background:var(--azul)}figure.g div{aspect-ratio:16/9}
+figcaption{padding-top:12px;color:var(--gris)}figcaption b{display:block;color:var(--tinta);font-size:19px}
+
+.azul{background:var(--azul);color:#fff}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);margin-top:36px}
+ol,ul{margin:14px 0 0;padding-left:1.3em}li{padding:5px 0 5px 4px}li::marker{color:var(--sol);font-weight:700}
+.azul .nota{margin-top:34px;max-width:46em;font-size:17px}
+.nov{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 48px}
+.nov article{border-top:3px solid var(--rojo);padding:20px 0 34px}.nov article h3{font-size:26px}.nov time{color:var(--gris)}.nov li::marker{color:var(--rojo)}
+dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px 32px;margin:30px 0 0}
+dl div{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid #d9dbe5;padding-bottom:9px}dt{font-weight:700;color:var(--rojo);min-width:92px}dd{margin:0}
+.fin{background:var(--rojo);color:#fff}.fin .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:28px 48px;align-items:center}
+footer{background:var(--tinta);color:#d5d8e6;font-size:15px;padding:32px max(5vw,18px)}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr);min-height:0}header>img{order:-1;height:auto;min-height:0;aspect-ratio:1/.86}header>div{padding:28px 18px 40px;gap:20px}
+figure,figure.g{grid-column:span 6}figure div,figure.g div{aspect-ratio:16/9}.fotos{gap:28px}.dos,.nov,.fin .in{grid-template-columns:minmax(0,1fr)}.cel #pasar{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.b{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Cartonero Life</h1>
+    <p class="lema">Salís con el carro por Avellaneda, revisás contenedores, vendés el cartón y te las arreglás para comer, dormir y que no te roben. Todo Flores para recorrer.</p>
+    {{BOTONES}}
+    <p class="nota">Gratis. Versión {{V}}, del {{FECHA}}. Se juega en computadora, con teclado y mouse. <a href="#abrir">Cómo abrirlo</a></p>
+    <button id="pasar" type="button">Mandar el link a mi compu</button>
+  </div>
+  <img src="img/portada.jpg" width="1536" height="1350" alt="El cartonero corre por la avenida tirando de su carro azul con parlantes">
+</header>
+<main>
+<section class="band"><div class="in">
+  <h2>Un día en el barrio</h2>
+  <div class="fotos">
+    <figure class="g"><div><img loading="lazy" src="img/tacho.jpg" alt="De noche, revisando un contenedor verde en la avenida"></div><figcaption><b>Revisar los tachos</b>Cartón, botellas, hallazgos raros y hasta un colchón para pasar la noche.</figcaption></figure>
+    <figure class="g"><div><img loading="lazy" src="img/colectivo.jpg" alt="El 172 cruza una esquina de Avellaneda"></div><figcaption><b>Tomarte el 172</b>También pasan el 106, el 134, el 113 y el 92. Podés colarte, si el chofer no te ve.</figcaption></figure>
+    <figure><div><img loading="lazy" src="img/ropa.jpg" alt="El local de ropa, con maniquíes"></div><figcaption><b>Armar tu personaje</b>Altura, peso, ropa prenda por prenda, peluquería y tatuajes.</figcaption></figure>
+    <figure><div><img loading="lazy" src="img/feria.jpg" alt="Una feria con puestos de verdura y ropa en la calle"></div><figcaption><b>Vivir los días especiales</b>Ferias, partidos de la Selección, cortes de luz y Navidad.</figcaption></figure>
+    <figure><div><img loading="lazy" src="img/bici.jpg" alt="El cartonero anda en bicicleta"></div><figcaption><b>Hacer changas</b>Repartir en bici, descargar camiones, limpiar vidrios y mudanzas.</figcaption></figure>
+  </div>
+</div></section>
+<section class="band azul" id="abrir"><div class="in">
+  <h2>Cómo abrirlo la primera vez</h2>
+  <div class="dos">
+    <div><h3>Windows</h3><ol><li>Clic derecho en el archivo y “Extraer todo”. No lo abras desde adentro del zip.</li><li>Entrá a la carpeta y abrí “Cartonero Life.exe”.</li><li>Si aparece “Windows protegió su PC”, tocá “Más información” y después “Ejecutar de todas formas”.</li></ol></div>
+    <div><h3>Mac</h3><ol><li>Abrí el zip y pasá el juego a Aplicaciones.</li><li>Abrilo. La primera vez la Mac no te va a dejar: cerrá ese aviso.</li><li>Andá a Ajustes del Sistema, “Privacidad y seguridad”, y abajo de todo tocá “Abrir igualmente”.</li></ol></div>
+  </div>
+  <p class="nota">El aviso sale porque el juego no tiene la firma paga de Apple ni de Microsoft. En Mac necesitás chip Apple (M1 o más nuevo) y macOS 12 en adelante. Si anda lento, tocá Esc, Opciones, y bajá la calidad a Rendimiento.</p>
+</div></section>
+<section class="band"><div class="in nov">
+  <div><h2>Novedades</h2><p style="margin-top:16px">Para actualizar, bajá la versión nueva y reemplazá la vieja. Tu partida se guarda aparte y no se pierde.</p></div>
+  <div>{{NOVEDADES}}</div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="in">
+  <h2>Controles</h2>
+  <dl><div><dt>WASD</dt><dd>Caminar</dd></div><div><dt>Shift</dt><dd>Correr</dd></div><div><dt>E</dt><dd>Usar, hablar, agarrar el carro</dd></div><div><dt>Clic</dt><dd>Pegar</dd></div><div><dt>Clic derecho</dt><dd>Cubrirse</dd></div><div><dt>F</dt><dd>Charlar</dd></div><div><dt>R</dt><dd>Robar</dd></div><div><dt>Z</dt><dd>Dormir</dd></div><div><dt>G</dt><dd>Poner la manta para vender</dd></div><div><dt>I</dt><dd>Inventario y ropa</dd></div><div><dt>V</dt><dd>Celular</dd></div><div><dt>M</dt><dd>Mapa</dd></div></dl>
+</div></section>
+<section class="band fin"><div class="in"><h2>Agarrá el carro</h2>{{BOTONES}}</div></section>
+</main>
+<footer><div class="in">El juego tiene peleas, armas y robos. Personajes: Microsoft Rocketbox (MIT). Objetos y texturas: Poly Haven (CC0). Sonidos: Kenney (CC0). Recorridos de colectivos: © colaboradores de OpenStreetMap (ODbL). Las marcas que aparecen pertenecen a sus dueños.</div></footer>
+<script>
+{const b=document.getElementById('pasar');if(navigator.share&&/Android|iPhone|iPad/i.test(navigator.userAgent)){document.documentElement.classList.add('cel');b.onclick=()=>navigator.share({title:'Cartonero Life',url:location.href.split('#')[0]}).catch(()=>{})}}
+</script>
+</body>
+</html>
