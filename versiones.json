@@ -2,15 +2,16 @@
   {
     "v": "0.7",
     "fecha": "23 de diciembre de 2026",
-    "mac": 296,
-    "win": 336,
+    "mac": 229,
+    "win": 194,
     "cambios": [
       "Ahora te da sueño y dormís en la calle. Si elegís un lugar muy a la vista, te echan.",
       "En los tachos aparecen mantas, almohadas, bolsas de dormir y colchones.",
       "Beto, el fletero: lo llamás por el celular y te lleva el carro. De noche y en hora pico cobra el doble.",
       "Nueva calle: Aranguren, con colectivos.",
       "Si viajás sin pagar y el chofer se da cuenta, te baja de una patada.",
-      "El candado del carro es más caro y baja los robos a la mitad."
+      "El candado del carro es más caro y baja los robos a la mitad.",
+      "Se instala como cualquier programa y tiene ícono propio."
     ]
   }
 ]
