@@ -1,5 +1,22 @@
 [
   {
+    "v": "0.9",
+    "fecha": "24 de diciembre de 2026",
+    "mac": 231,
+    "intel": 235,
+    "win": 198,
+    "cambios": [
+      "Arreglado: el pelo y la barba cambian de color por separado, en la peluquería y al crear el personaje.",
+      "Muchos menos tirones al caminar y cuando aparecen autos, colectivos y gente.",
+      "Guardado más seguro: hay una copia de respaldo, y se recuerdan la misión en marcha y los tachos que ya vaciaste.",
+      "\"Empezar de nuevo\" pregunta antes de borrar la partida.",
+      "El reloj y el hambre no corren mientras armás tu personaje.",
+      "Si cortás una changa, te queda la plata que ya cobraste.",
+      "Si el colectivo queda trabado, te podés bajar ahí.",
+      "Muchos arreglos más en misiones, clientes, policía, secuestros, fiestas y carteles."
+    ]
+  },
+  {
     "v": "0.8",
     "fecha": "24 de diciembre de 2026",
     "mac": 232,
