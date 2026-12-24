@@ -1,5 +1,27 @@
 [
   {
+    "v": "0.8",
+    "fecha": "24 de diciembre de 2026",
+    "mac": 232,
+    "intel": 234,
+    "win": 198,
+    "cambios": [
+      "Subís de nivel laburando: arrancás con lo básico y se van desbloqueando las herramientas, mejoras y trabajos más avanzados.",
+      "Clientes fijos: porteros y locales te guardan el cartón a cierta hora. Si cumplís te dan más; si fallás, se lo dan a otro.",
+      "De noche pasa el camión de la basura vaciando los contenedores: hay que ganarle.",
+      "Hay otros cartoneros con carro propio. Podés arreglar con ellos, pagarles, correrlos o hacerte socio.",
+      "Frío y calor: importan la ropa, la manta, la sombra y el agua. Hay canillas en la calle.",
+      "28 logros y un resumen de todo lo que hiciste.",
+      "Tutorial para empezar, que se puede saltar.",
+      "Calidad Muy baja, para computadoras viejas.",
+      "La altura y el peso ahora tienen ventajas y desventajas: el bajo corre más, el alto pega más fuerte y de más lejos.",
+      "Arreglado: los colectivos ya no te dejan afuera al subir, y los autos frenan si te atropellan.",
+      "Arreglado: la imagen no tiembla más al elegir ropa o armar el personaje, y los paneles entran enteros en cualquier pantalla.",
+      "Arreglado: el pelo ya no atraviesa gorras, sombreros y vinchas. Los vidrios se pueden limpiar parándose adelante del auto.",
+      "El menú avisa cuando hay una versión nueva."
+    ]
+  },
+  {
     "v": "0.7",
     "fecha": "23 de diciembre de 2026",
     "mac": 229,

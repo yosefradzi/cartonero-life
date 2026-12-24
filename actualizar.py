@@ -15,5 +15,5 @@ h = datetime.date.today(); mb = {k: round(z.stat().st_size / 1e6) for k, z in Z.
 run("gh", "release", "create", f"v{v}", *map(str, Z.values()), "-R", REPO, "--title", f"Versión {v}", "--notes", "\n".join("- " + c for c in cambios))
 L.insert(0, {"v": v, "fecha": f"{h.day} de {MES[h.month - 1]} de {h.year}", "mac": mb["Mac"], "intel": mb["Intel"], "win": mb["Windows"], "cambios": cambios})
 J.write_text(json.dumps(L, ensure_ascii=False, indent=2) + "\n"); run(sys.executable, "armar.py")
-run("git", "add", "versiones.json", "index.html"); run("git", "commit", "-qm", f"Versión {v}"); run("git", "push", "-q")
+run("git", "add", "versiones.json", "index.html"); run("git", "commit", "-qm", f"Versión {v}", "-m", "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"); run("git", "push", "-q")
 print(f"Listo: https://yosefradzi.github.io/cartonero-life/ (tarda un minuto en verse)")
