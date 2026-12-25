@@ -1,5 +1,23 @@
 [
   {
+    "v": "1.0",
+    "fecha": "25 de diciembre de 2026",
+    "mac": 247,
+    "intel": 250,
+    "win": 210,
+    "cambios": [
+      "Calle nueva: Bacacay, y una plaza con calesita y sortija, hamacas, tobogán, subibaja, barras y tatetí. Todo se usa.",
+      "Mapa nuevo: con zoom, para moverlo, marcar a dónde ir y filtrar, con un dibujito para cada lugar.",
+      "Más vida: gente paseando perros, corredores que te invitan a dar la vuelta manzana y más cosas para hacer en las calles chicas.",
+      "La gente y los trabajos aparecen donde y cuando tienen sentido, y se nota más cuando alguien te busca.",
+      "Triciclo de carga: se pedalea, va más rápido y se tunea. Sale 200.000 pesos y aparece con la historia avanzada.",
+      "Si un policía saca el arma y lo matás, el arma siempre queda en el piso.",
+      "Ropa de cartonero: uniforme de la cooperativa, grafa, chalecos y botines. Con uniforme te respetan más.",
+      "Arreglados los tatuajes que se cortaban o quedaban tapados.",
+      "Muchos arreglos más: atropellos, dormir, camión de basura, probador y tirones."
+    ]
+  },
+  {
     "v": "0.9",
     "fecha": "24 de diciembre de 2026",
     "mac": 231,
